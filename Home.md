@@ -23,6 +23,10 @@ setUserInput( (prevState)=>{
 
 ```
 
+if a form tag has a button with type submit and when we click on that button the request is sent to server so if we want to prevent that 
+, we can use event.preventDefault() method 
+
+
 
 
 
