@@ -64,4 +64,8 @@ function Car() {
   )
 }
 ```
+# useEffect()
+The useEffect Hook allows you to perform side effects in your components.
+
+
 
