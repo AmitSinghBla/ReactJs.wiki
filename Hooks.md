@@ -8,3 +8,16 @@ To use the useState Hook, we first need to import it into our component.
 ```
 import { useState } from "react";
 ```
+
+Example
+
+```
+import { useState } from "react";
+
+function FavoriteColor() {
+  const [color, setColor] = useState(""); 
+//color, is the current state
+//setColor, is the function that is used to update our state
+//we set the initial state to an empty string: useState("")
+}
+```
