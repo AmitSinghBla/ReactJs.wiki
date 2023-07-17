@@ -22,3 +22,22 @@ function FavoriteColor() {
 2. setColor, is the function that is used to update our state
 3. We set the initial state to an empty string: useState("")
 
+Update the value of state
+```
+import { useState } from "react";
+
+function FavoriteColor() {
+  const [color, setColor] = useState("red");
+
+  return (
+    <>
+      <h1>My favorite color is {color}!</h1>
+      <button
+        type="button"
+        onClick={() => setColor("blue")}
+      >Blue</button>
+    </>
+  )
+}
+```
+
