@@ -65,7 +65,63 @@ function Car() {
 }
 ```
 # useEffect()
-The useEffect Hook allows you to perform side effects in your components.
+The useEffect Hook allows you to perform side effects in your components. Some examples of side effects are: fetching data, directly updating the DOM, and timers. It will be called at last.
+useEffect accepts two arguments. The second argument is optional.
+useEffect(<function>, <dependency>)
+
+## No dependency passed
+```
+useEffect(() => {
+  //Runs on every render
+});
+```
+
+## An empty array
+```
+useEffect(() => {
+  //Runs only on the first render
+}, []);
+```
+
+## Props or state values
+```
+useEffect(() => {
+  //Runs on the first render
+  //And any time any dependency value changes
+}, [prop, state]);
+```
+Example
+```
+import { useState, useEffect } from "react";
+
+function App() {
+    const [count, setCount] = useState(0);
+    const [calculation, setCalculation] = useState(0);
+  
+    useEffect(() => {
+      console.log("inside useEffect")
+      setCalculation(() => count * 2);
+    }, [count]); // <- add the count variable here
+  
+    const onClickFunc = ()=>{
+        console.log("inside onClickFunc")
+        setCount((count) => count + 1)
+        console.log(count)
+    }
+    console.log(count, calculation)
+
+    return (
+      <>
+        <p>Count: {count}</p>
+        <button onClick={onClickFunc}>+</button>
+        <p>Calculation: {calculation}</p>
+      </>
+    );
+  }
+
+export default App
+```
+
 
 
 
