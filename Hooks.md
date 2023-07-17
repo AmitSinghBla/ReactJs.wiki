@@ -1,2 +1,10 @@
 # Definition
 React Hooks are simple JavaScript functions that we can use to isolate the reusable part from a functional component. Hooks can be stateful and can manage side-effects.
+
+## useState()
+useState is React Hook that allows you to add state to a functional component. It returns an array with two values: the current state and a function to update it. The Hook takes an initial state value as an argument and returns an updated state value whenever the setter function is called.
+
+To use the useState Hook, we first need to import it into our component.
+```
+import { useState } from "react";
+```
