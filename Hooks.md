@@ -16,8 +16,9 @@ import { useState } from "react";
 
 function FavoriteColor() {
   const [color, setColor] = useState(""); 
-//color, is the current state
-//setColor, is the function that is used to update our state
-//we set the initial state to an empty string: useState("")
 }
 ```
+1. color, is the current state
+2. setColor, is the function that is used to update our state
+3. We set the initial state to an empty string: useState("")
+
