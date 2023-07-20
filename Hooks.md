@@ -124,7 +124,16 @@ function App() {
 export default App
 ```
 
-# useMemo()
+# React Memo
+React Memo is a higher-order component that wraps around a component to memorize the rendered output and avoid unnecessary renderings. A memorized component will only re-render when there is a change in props value or when the state and context of the component change.
+You can wrap your component with React.memo() like this
+```
+const myComponent = (props) => {
+    /* render using props */
+};
+
+export const MemoizedComponent = React.memo(myComponent);
+```
 
 
 
