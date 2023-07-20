@@ -124,6 +124,8 @@ function App() {
 export default App
 ```
 
+# useMemo()
+
 
 
 
