@@ -157,7 +157,7 @@ function App() {
 
   return (
     <div className="app">
-      <DemoList title={listTitle} items={listItems} />
+      <DemoList title={listTitle} items={listItems} /> // If there is No change in listItems, then DemoOutput will not re-render.
       <Button onClick={changeTitleHandler}>Change List Title</Button>
     </div>
   );
