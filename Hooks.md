@@ -144,6 +144,28 @@ const memorizedResult = useMemo(compute, dependencies);
 1. If the dependencies don't change during the next renderings, then useMemo() doesn't invoke compute, but returns the memorized value.
 2. If the dependencies change during re-rendering, then useMemo() invokes compute, memoizes the new value, and returns it.
 
+Example
+```
+function App() {
+  const [listTitle, setListTitle] = useState('My List');
+
+  const changeTitleHandler = useCallback(() => {
+    setListTitle('New Title');
+  }, []); // No Dependency. It will render only once 
+
+  const listItems = useMemo(() => [5, 3, 1, 10, 9], []); // No Dependency. It will render only once 
+
+  return (
+    <div className="app">
+      <DemoList title={listTitle} items={listItems} />
+      <Button onClick={changeTitleHandler}>Change List Title</Button>
+    </div>
+  );
+}
+
+export default App;
+```
+
 
 
 
