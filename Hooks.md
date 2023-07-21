@@ -137,7 +137,7 @@ export const MemoizedComponent = React.memo(myComponent);
 Use it when your component often renders with the same props. This happens to child components who are forced to re-render with the same props whenever the parent component renders.
 
 # useMemo()
-The useMemo is a hook used in the functional component of react that returns a memorized value. useMemo() accepts 2 arguments — a function compute that computes a result, and the dependencies array.
+The useMemo is a hook used in the functional component of react that returns a memorized value. useMemo() accepts 2 arguments — a function compute that computes a result, and the dependencies array. Basically it is for array and objects.
 ```
 const memorizedResult = useMemo(compute, dependencies);
 ```
@@ -145,7 +145,7 @@ const memorizedResult = useMemo(compute, dependencies);
 2. If the dependencies change during re-rendering, then useMemo() invokes compute, memorizes the new value, and returns it.
 
 # useCallback()
-useCallback is a hook that will return a memorized version of the callback function that only changes if one of the dependencies has changed.
+useCallback is a hook that will return a memorized version of the callback function that only changes if one of the dependencies has changed. Basically it is for functions.
 ```
 const memoizedCallback = useCallback(
  () => {
