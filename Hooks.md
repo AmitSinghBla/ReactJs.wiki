@@ -139,7 +139,9 @@ Use it when your component often renders with the same props. This happens to ch
 # useMemo()
 The useMemo is a hook used in the functional component of react that returns a memorized value. useMemo() accepts 2 arguments — a function compute that computes a result, and the dependencies array. 
 ```
-const memorizedResult = useMemo(compute, dependencies);
+useMemo(()=>{
+  doSomething();
+}, [dependencies]);
 ```
 1. If the dependencies don't change during the next renderings, then useMemo() doesn't invoke compute, but returns the memorized value.
 2. If the dependencies change during re-rendering, then useMemo() invokes compute, memorizes the new value, and returns it.
@@ -147,12 +149,9 @@ const memorizedResult = useMemo(compute, dependencies);
 # useCallback()
 useCallback is a hook that will return a memorized version of the callback function that only changes if one of the dependencies has changed. 
 ```
-const memoizedCallback = useCallback(
- () => {
-   doSomething(a, b);
- },
- [a, b],
-);
+useCallback(()=>{
+  doSomething();
+}, [dependencies]);
 ```
 Example
 ```
@@ -175,7 +174,7 @@ function App() {
 
 export default App;
 ```
-
+**The main difference between useMemo and useCallback hook is, useMemo returns memoized value and useCallback returns memoised function.**
 
 
 
