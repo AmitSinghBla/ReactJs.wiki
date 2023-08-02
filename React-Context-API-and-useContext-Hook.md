@@ -20,7 +20,7 @@ const App = () => {
 const App = () => {
  const [text, setText] = useState("");
   return (
-    <Context.Provider value={{ text }}>
+    <Context.Provider value={{ txt: text }}>
       /* ... */
     </Context.Provider>
   );
@@ -31,7 +31,7 @@ const App = () => {
 const App = () => {
  const [text, setText] = useState("");
   return (
-    <Context.Provider value={{ text }}>
+    <Context.Provider value={{ txt: text }}>
       <Child />
     </Context.Provider>
   );
@@ -46,7 +46,7 @@ The useContext Hook provides function components access to the context value for
 ```
 const Child = () => {
   const ctx = useContext(Context);
-  return <div>{ctx.data}</div>;
+  return <div>{ctx.txt}</div>;
 };
 ```
 
@@ -58,8 +58,8 @@ import React, { createContext, useContext } from "react";
 const Context = createContext();
 
 const Child5 = () => {
-  const context = useContext(Context);
-  return <div>{context.data}</div>;
+  const ctx = useContext(Context);
+  return <div>{ctx.txt}</div>;
 };
 
 const Child4 = () => {
@@ -79,8 +79,9 @@ const Child = () => {
 };
 
 const App = () => {
+const [text, setText] = useState("Hi");
   return (
-    <Context.Provider value={{ data: "Data from context!" }}>
+    <Context.Provider value={{ txt: text }}>
       <Child />
     </Context.Provider>
   );
