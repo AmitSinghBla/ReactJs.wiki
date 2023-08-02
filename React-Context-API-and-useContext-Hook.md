@@ -51,7 +51,7 @@ const Child = () => {
 ```
 
 ## Example
-if we had numerous child components within the component hierarchy tree. As an example, assume we had <Child />, <Child2 />, <Child3 />, <Child4 /> and <Child5 /> components where each child component is a parent to the other. We’ll have the lowest-most component (<Child5 />) attempt to access and render the Context data value.
+if we had numerous child components within the component hierarchy tree. As an example, assume we had Child, Child2, Child3, Child4 and Child5 components where each child component is a parent to the other. We’ll have the lowest-most component (Child5) attempt to access and render the Context data value.
 ```
 import React, { createContext, useContext } from "react";
 
