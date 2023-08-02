@@ -40,7 +40,7 @@ const App = () => {
 7. We can have the Child component retrieve the current context value with the help of the useContext Hook.
 
 # useContext()
-The useContext Hook provides function components access to the context value for a context object. Takes the context object (i.e., value returned from React.createContext() as the one argument it accepts and returns the current context value as given by the nearest context provider.
+The useContext Hook provides function components access to the context value for a context object. Takes the context object (i.e., value returned from React.createContext()) as the one argument it accepts and returns the current context value as given by the nearest context provider.
 
 8. Now the Child component in our example use the useContext hook to access the data property available in our application context.
 ```
