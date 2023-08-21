@@ -4,7 +4,7 @@ The React Context API is a way for a React app to effectively produce global var
 ## How to use Context API?
 1. Create a file e.g. Context.js
 2. Then we need to create the Context object with the createContext() function.
-```react
+```javascript
 import React, { createContext } from "react";
 const Context = createContext();
 ```
