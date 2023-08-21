@@ -5,13 +5,13 @@ React Hooks are simple JavaScript functions that we can use to isolate the reusa
 useState is React Hook that allows you to add state to a functional component. It returns an array with two values: the current state and a function to update it. The Hook takes an initial state value as an argument and returns an updated state value whenever the setter function is called.
 
 To use the useState Hook, we first need to import it into our component.
-```
+```javascript
 import { useState } from "react";
 ```
 
 Example
 
-```
+```javascript
 import { useState } from "react";
 
 function FavoriteColor() {
@@ -23,7 +23,7 @@ function FavoriteColor() {
 3. We set the initial state to an empty string: useState("")
 
 ## Update the value of state
-```
+```javascript
 import { useState } from "react";
 
 function FavoriteColor() {
@@ -38,7 +38,7 @@ function FavoriteColor() {
 ```
 
 ## Updating Objects and Array in State
-```
+```javascript
 import { useState } from "react";
 
 function Car() {
@@ -67,33 +67,33 @@ function Car() {
 # useEffect()
 The useEffect Hook allows you to perform side effects in your components. Some examples of side effects are: fetching data, directly updating the DOM, and timers. It will be called at last.
 useEffect accepts two arguments. The second argument is optional. 
-```
+```javascript
 useEffect(<function>, <dependency>)
 ```
 
 ## No dependency passed
-```
+```javascript
 useEffect(() => {
   //Runs on every render
 });
 ```
 
 ## An empty array
-```
+```javascript
 useEffect(() => {
   //Runs only on the first render
 }, []);
 ```
 
 ## Props or state values
-```
+```javascript
 useEffect(() => {
   //Runs on the first render
   //And any time any dependency value changes
 }, [prop, state]);
 ```
 Example
-```
+```javascript
 import { useState, useEffect } from "react";
 
 function App() {
@@ -127,7 +127,7 @@ export default App
 # React Memo
 React Memo is a higher-order component that wraps around a component to memorize the rendered output and avoid unnecessary renderings. A memorized component will only re-render when there is a change in props value or when the state and context of the component change.
 You can wrap your component with React.memo() like this
-```
+```javascript
 const myComponent = (props) => {
     /* render using props */
 };
@@ -138,7 +138,7 @@ Use it when your component often renders with the same props. This happens to ch
 
 # useMemo()
 The useMemo is a hook used in the functional component of react that returns a memorized value. useMemo() accepts 2 arguments — a function compute that computes a result, and the dependencies array. 
-```
+```javascript
 useMemo(()=>{
   doSomething();
 }, [dependencies]);
@@ -148,13 +148,13 @@ useMemo(()=>{
 
 # useCallback()
 useCallback is a hook that will return a memorized version of the callback function that only changes if one of the dependencies has changed. 
-```
+```javascript
 useCallback(()=>{
   doSomething();
 }, [dependencies]);
 ```
 Example
-```
+```javascript
 function App() {
   const [listTitle, setListTitle] = useState('My List');
 
