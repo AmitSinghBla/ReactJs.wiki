@@ -33,3 +33,4 @@ const store = createStore(counterReducer)
 ```javascript
 export default store
 ```
+# Understanding with Example
