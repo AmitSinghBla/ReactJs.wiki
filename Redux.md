@@ -19,3 +19,17 @@ import { createStore } from "@reduxjs/toolkit";
 * The reducer function is responsible for handling all of the actions that are dispatched, and calculating what the entire new state result should be every time.
 
 **Note** They are not allowed to modify the existing state. Instead, they must make immutable updates, by copying the existing state and making changes to the copied values.
+
+```javascript
+const counterReducer = (state,action)=>{}
+```
+
+4. We will pass the Reducer Function to the createStore, whose result will be stored in a variable.
+```javascript
+const store = createStore(counterReducer)
+```
+
+5. Export the variable
+```javascript
+export default store
+```
