@@ -10,7 +10,11 @@ npm install redux react-redux
 # Starting with Redux
 
 1. We will first setup a Store Folder within which we will create a datacenter file named xyz.
-2. install createStore 
+2. Install createStore 
 ```javascript
 import { createStore } from "@reduxjs/toolkit";
 ```
+3. **Reducer function ** 
+Reducers are functions that take the current state and an action as arguments, and return a new state result. A Redux app really only has one reducer function: the "root reducer" function that you will pass to createStore later on.
+The reducer function is responsible for handling all of the actions that are dispatched, and calculating what the entire new state result should be every time.
+** Note ** They are not allowed to modify the existing state. Instead, they must make immutable updates, by copying the existing state and making changes to the copied values.
