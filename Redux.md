@@ -116,6 +116,40 @@ const store = createStore(counterReducer)
 export default store
 ```
 
+Now lets subscribe Counter.js to Index.js(store).
+
+**Counter.js**
+
+* Import useDispatch and useSelector
+* counter variable will hold the value of state.counter from Index.js
+* dispatch variable will hold the value of useDispatch()
+* Function will dispatch action type in form of object to Index.js
+```javascript
+import classes from './Counter.module.css';
+import { useDispatch, useSelector } from 'react-redux';
+
+const Counter = () => {
+  const counter = useSelector(state => state.counter)
+  const dispatch = useDispatch();
+  const incrementHandler = () => { dispatch({type:"increment"}) };
+  const decrementHandler = () => { dispatch({type:"decrement"}) };
+  const resetHandler = () => { dispatch({type:"reset"}) };
+
+
+  return (
+    <main className={classes.counter}>
+      <h1>Redux Counter</h1>
+      <div className={classes.value}>{counter}</div>
+      <button onClick={incrementHandler}>Increment</button>
+      <button onClick={decrementHandler}>Decrement</button>
+      <button onClick={resetHandler}>Reset</button>
+    </main>
+  );
+};
+
+export default Counter;
+```
+
 Main **Index.js**
 
 Wrap App.js with Provider, pass store variable as a prop to App.js
