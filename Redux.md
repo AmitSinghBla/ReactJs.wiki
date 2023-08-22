@@ -44,6 +44,7 @@ export default store
 
 # Understanding with Example
 **App.js**
+
 In App.js we are returning Counter component.
 ```javascript
 import Counter from './components/Counter';
@@ -57,13 +58,16 @@ export default App;
 
 **Counter.js**
 
+* We have created a counter application where user can Increment or Decrement value of counter.
+* Three are three buttons.
+* We will manage the state of Counter.js with Redux.
 ```javascript
 import classes from './Counter.module.css';
 
 const Counter = () => {
   const incrementHandler = () => {};
   const decrementHandler = () => {};
-  const toggleCounterHandler = () => {};
+  const resetHandler = () => {};
 
 
   return (
@@ -72,10 +76,11 @@ const Counter = () => {
       <div className={classes.value}>-- COUNTER VALUE --</div>
       <button onClick={incrementHandler}>Increment</button>
       <button onClick={decrementHandler}>Decrement</button>
-      <button onClick={toggleCounterHandler}>Toggle Counter</button>
+      <button onClick={resetHandler}>Reset</button>
     </main>
   );
 };
 
 export default Counter;
+
 ```
