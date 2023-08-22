@@ -43,3 +43,39 @@ export default store
 ```
 
 # Understanding with Example
+**App.js**
+In App.js we are returning Counter component.
+```javascript
+import Counter from './components/Counter';
+
+function App() {
+  return ( <Counter />);
+}
+
+export default App;
+```
+
+**Counter.js**
+
+```javascript
+import classes from './Counter.module.css';
+
+const Counter = () => {
+  const incrementHandler = () => {};
+  const decrementHandler = () => {};
+  const toggleCounterHandler = () => {};
+
+
+  return (
+    <main className={classes.counter}>
+      <h1>Redux Counter</h1>
+      <div className={classes.value}>-- COUNTER VALUE --</div>
+      <button onClick={incrementHandler}>Increment</button>
+      <button onClick={decrementHandler}>Decrement</button>
+      <button onClick={toggleCounterHandler}>Toggle Counter</button>
+    </main>
+  );
+};
+
+export default Counter;
+```
