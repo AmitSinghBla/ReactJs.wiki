@@ -84,3 +84,30 @@ const Counter = () => {
 export default Counter;
 
 ```
+
+**Index.js**
+
+This file will work as a datacenter to store states of Counter.js
+```javascript
+import { createStore } from "@reduxjs/toolkit";
+
+const counterReducer = (state={counter:0},action)=>{
+    if(action.type === "increment"){
+        return { counter : state.counter +1 }
+    }
+
+    if(action.type === "decrement"){
+        return { counter : state.counter -1 }
+    }
+
+    if(action.type === "reset"){
+        return { counter : state.counter*0  }
+    }
+
+    return state;
+}
+
+const store = createStore(counterReducer)
+
+export default store
+```
