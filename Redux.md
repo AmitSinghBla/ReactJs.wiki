@@ -87,7 +87,11 @@ export default Counter;
 
 **Index.js**
 
-This file will work as a datacenter to store states of Counter.js
+* This file will work as a datacenter to store states of Counter.js
+* We are passing default value of counter (0) in state as a object.
+* Action argument will be used to compare to the dispatched value from Counter.js
+* Reducer Function will return state
+
 ```javascript
 import { createStore } from "@reduxjs/toolkit";
 
