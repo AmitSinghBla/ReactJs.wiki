@@ -3,6 +3,6 @@ Redux is a pattern and library for managing and updating application state, usin
 
 ## Redux Installation
 We need to install the redux packages in node module.
-```node
+```cmd
 npm install redux react-redux
 ```
