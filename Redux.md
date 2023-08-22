@@ -33,4 +33,13 @@ const store = createStore(counterReducer)
 ```javascript
 export default store
 ```
+
+This is what it should look like:
+```javascript
+import { createStore } from "@reduxjs/toolkit";
+const counterReducer = (state,action)=>{}
+const store = createStore(counterReducer)
+export default store
+```
+
 # Understanding with Example
