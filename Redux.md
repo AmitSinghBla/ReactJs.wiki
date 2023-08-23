@@ -12,7 +12,7 @@ npm install redux react-redux
 1. We will first setup a Store Folder within which we will create a datacenter file named xyz.
 2. Install createStore 
 ```javascript
-import { createStore } from "@reduxjs/toolkit";
+import {legacy_createStore as createStore } from 'redux'
 ```
 3. **Reducer function**
 * Reducers are functions that take the current state and an action as arguments, and return a new state result. A Redux app really only has one reducer function: the "root reducer" function that you will pass to createStore later on.
@@ -36,7 +36,7 @@ export default store
 
 This is what it should look like:
 ```javascript
-import { createStore } from "@reduxjs/toolkit";
+import {legacy_createStore as createStore } from 'redux';
 const counterReducer = (state,action)=>{}
 const store = createStore(counterReducer)
 export default store
@@ -90,10 +90,10 @@ export default Counter;
 * This file will work as a datacenter to store states of Counter.js
 * We are passing default value of counter (0) in state as a object.
 * Action argument will be used to compare to the dispatched value from Counter.js
-* Reducer Function will return state
+* Reducer Function will return state (object)
 
 ```javascript
-import { createStore } from "@reduxjs/toolkit";
+import {legacy_createStore as createStore } from 'redux';
 
 const counterReducer = (state={counter:0},action)=>{
     if(action.type === "increment"){
@@ -120,8 +120,8 @@ Now lets subscribe Counter.js to Index.js(store).
 
 **Counter.js**
 
-* Import useDispatch and useSelector
-* counter variable will hold the value of state.counter from Index.js
+* Import useDispatch and useSelector hooks
+* counter variable will hold the value of state.counter derived from state of Index.js
 * dispatch variable will hold the value of useDispatch()
 * Function will dispatch action type in form of object to Index.js
 ```javascript
